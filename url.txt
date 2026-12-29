@@ -1,1 +1,1 @@
-https://configuration-toll-characteristics-comedy.trycloudflare.com
+https://api.trycloudflare.com
